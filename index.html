@@ -2,128 +2,71 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070a0d">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060b12">
   <meta name="color-scheme" content="dark">
   <meta name="description" content="ILLUMINATI — the pursuit of knowledge, independent thought and inner discipline. Lux intus, lux mundi.">
+  <meta property="og:url" content="https://illuminati.cv/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ILLUMINATI — Lux intus, lux mundi">
   <meta property="og:description" content="ILLUMINATI — the pursuit of knowledge, independent thought and inner discipline. Lux intus, lux mundi.">
-  <meta property="og:url" content="https://illuminati.cv/">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/eye-transparent.png">
+  <link rel="preload" href="fonts/CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="page.css">
   <title>ILLUMINATI — Lux intus, lux mundi</title>
-  <style>
-    :root{color-scheme:dark;--bg:#070a0d;--cream:#f1ece2;--silver:#d2cabe;--muted:#a9a69f;--accent:#d1b894;--mx:0px;--my:0px}
-    *,*::before,*::after{box-sizing:border-box}
-    html{min-width:320px}
-    body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit}
-    ::selection{background:rgba(195,177,142,.40);color:#fff}
-    .experience{isolation:isolate;position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;background:#070a0d}
-    .ether,.sky-lines,.mist,.veil,.grain{position:absolute;inset:0;pointer-events:none}
-    .ether{z-index:-9;background:
-      radial-gradient(ellipse 52% 64% at 50% 40%,rgba(53,66,73,.18) 0%,rgba(13,21,27,.12) 48%,transparent 90%),
-      radial-gradient(ellipse 30% 45% at 3% 35%,rgba(64,62,60,.13),transparent 82%),
-      radial-gradient(ellipse 32% 50% at 97% 36%,rgba(57,60,67,.16),transparent 80%),
-      linear-gradient(118deg,#080b10,#0d1013 45%,#080b0f 69%,#06090c)}
-    .sky-lines{z-index:-8;inset:-25%;opacity:.31;background:repeating-radial-gradient(ellipse 48% 55% at 50% 45%,transparent 0 106px,rgba(164,168,173,.075) 107px,transparent 108px,transparent 165px);
-      transform:perspective(900px) rotateX(10deg) translate3d(calc(var(--mx)*.12),calc(var(--my)*.08),0)}
-    .mist{z-index:-6;inset:-20%;background:radial-gradient(ellipse 36% 23% at 50% 14%,rgba(203,209,211,.07),transparent 84%),radial-gradient(ellipse 26% 38% at 20% 62%,rgba(183,175,161,.075),transparent 85%),radial-gradient(ellipse 32% 34% at 82% 55%,rgba(196,194,191,.06),transparent 86%);filter:blur(35px);animation:breathe 14s ease-in-out infinite alternate}
-    .glyph{position:absolute;z-index:-4;pointer-events:none;aspect-ratio:1/1;display:grid;place-items:center;filter:drop-shadow(0 0 50px rgba(205,208,207,.12));will-change:transform}
-     .glyph img{width:100%;height:auto;display:block;object-fit:contain;opacity:.40;filter:blur(.25px);user-select:none;-webkit-user-drag:none;animation:levitate 15s ease-in-out infinite alternate}
-    .glyph-owl{width:clamp(280px,32vw,510px);left:max(-115px,calc(50% - 915px));top:clamp(125px,25vh,280px);transform:translate3d(calc(var(--mx)*-.60),calc(var(--my)*-.42),0) rotate(-7deg)}
-    .glyph-eye{width:clamp(285px,35vw,565px);right:max(-120px,calc(50% - 950px));top:clamp(120px,20vh,245px);transform:translate3d(calc(var(--mx)*.44),calc(var(--my)*.35),0) rotate(6deg)}
-    .glyph-eye img{opacity:.34;animation-delay:-7.5s;animation-duration:18s}
-    .glyph-owl::after,.glyph-eye::after{content:"";position:absolute;z-index:-1;inset:5%;border-radius:50%;background:radial-gradient(circle,rgba(200,201,194,.08),transparent 68%);filter:blur(24px)}
-    .veil{z-index:-2;background:radial-gradient(ellipse min(45vw,580px) 57% at 50% 47%,rgba(5,8,11,.81),rgba(7,10,13,.44) 64%,transparent 100%),
-        linear-gradient(0deg,#070a0d 0%,transparent 17%,transparent 78%,rgba(7,10,13,.42) 100%);}
-    .grain{z-index:6;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
-    .masthead{position:relative;z-index:5;display:flex;align-items:center;justify-content:flex-end;gap:18px;width:100%;max-width:1760px;margin:0 auto;padding:36px 5.2vw 0}
-    .brand{font-size:10px;font-weight:600;letter-spacing:.35em;color:#d9d4ca;text-decoration:none}
-    .mast-note{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#898b8b}
-    .mast-note:before{content:"";display:inline-block;width:25px;height:1px;background:rgba(196,189,174,.4);vertical-align:middle;margin-right:13px}
-    main{position:relative;z-index:3;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 24px 70px;max-width:900px;margin:auto;width:100%}
-    .overline{font-size:10px;letter-spacing:.35em;color:#c0b7a9;font-weight:500;text-transform:uppercase;margin:0 0 19px}
-    h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(76px,10.4vw,145px);font-weight:400;line-height:.83;letter-spacing:.10em;padding-left:.10em;margin:0;color:#f4efe5;text-shadow:0 0 43px rgba(226,223,215,.12)}
-    .motto{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(31px,3.8vw,48px);font-weight:400;font-style:italic;line-height:1.04;letter-spacing:.035em;margin:22px 0 0;color:#dbcbb6}
-    .motif{width:195px;height:18px;position:relative;margin:25px auto 23px;display:flex;align-items:center;justify-content:center;gap:12px}
-    .motif:before,.motif:after{content:"";width:78px;height:1px;background:linear-gradient(90deg,transparent,rgba(219,201,167,.44))}
-    .motif:after{transform:rotate(180deg)}
-    .motif span{width:5px;height:5px;border:1px solid rgba(215,195,160,.8);transform:rotate(45deg);flex-shrink:0}
-    .notice{max-width:690px}
-    .notice h2{margin:0 0 20px;font-size:10px;font-weight:500;letter-spacing:.31em;color:#d4c6b1;text-transform:uppercase}
-    .notice p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(21px,2.1vw,25px);font-weight:400;line-height:1.3;letter-spacing:.005em;color:#d0cbc3;margin:0 auto 15px}
-    .notice .secondary{color:#aaa9a5;font-size:clamp(20px,1.95vw,23px)}
-    .notice .purpose{font-style:italic;color:#c9b9a2;margin-top:8px;font-size:clamp(20px,1.95vw,23px)}
-    .address{margin-top:22px;display:inline-block;text-decoration:none;border-bottom:1px solid rgba(220,204,182,.42);padding:0 2px 9px;color:#e5ded2;font-size:12px;font-weight:500;letter-spacing:.17em;transition:color .25s,border-color .25s,transform .25s}
-    .address:hover{color:white;border-color:white;transform:translateY(-2px)}
-    .address:focus-visible{outline:2px solid #e8dfd3;outline-offset:6px}
-    footer{position:relative;z-index:5;width:100%;max-width:1760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 5.2vw 29px;color:#797e7e;font-size:8px;letter-spacing:.2em;text-transform:uppercase}
-    footer em{font-family:"Cormorant Garamond",Georgia,serif;font-size:17px;font-weight:400;color:#a49a8b;letter-spacing:.03em;text-transform:none}
-    @keyframes levitate{from{transform:translateY(12px)}to{transform:translateY(-14px)}}
-    @keyframes breathe{from{opacity:.65;transform:translateY(0)}to{opacity:1;transform:translateY(-16px)}}
-    @media(min-width:1650px){.glyph-owl{left:calc(50% - 920px)}.glyph-eye{right:calc(50% - 930px)}}
-    @media(max-width:1050px){.glyph-owl{left:-140px;top:24vh;opacity:.8}.glyph-eye{right:-170px;top:23vh;opacity:.8}main{max-width:760px}.veil{background:radial-gradient(ellipse 54% 60% at 50% 46%,rgba(5,8,11,.9),rgba(7,10,13,.58) 64%,transparent 100%)}}
-    @media(max-width:690px){
-      .masthead{padding:0;height:0;min-height:0}.mast-note{display:none}
-      .glyph-owl{width:52vw;max-width:230px;left:-3vw;top:46px;opacity:.85;transform:rotate(-9deg)}
-      .glyph-eye{width:52vw;max-width:230px;right:-3vw;top:49px;opacity:.8;transform:rotate(8deg)}
-      .glyph img{opacity:.44;animation-duration:16s}.glyph-eye img{opacity:.39}
-      .veil{background:linear-gradient(180deg,rgba(6,9,12,.06) 0%,rgba(7,10,13,.07) 16%,rgba(7,10,13,.94) 39%,rgba(7,10,13,.82) 85%,#070a0d 100%)}
-      main{padding:246px 25px 48px;justify-content:flex-start}
-        h1{font-size:clamp(50px,12.5vw,81px);letter-spacing:.065em;padding-left:.065em}
-      .motto{font-size:clamp(28px,6.6vw,37px);margin-top:18px}
-      .motif{margin:19px auto 17px;width:150px}.motif:before,.motif:after{width:58px}
-      .notice h2{font-size:9px;margin-bottom:17px;letter-spacing:.25em}
-      .notice p{font-size:21px;line-height:1.32;margin-bottom:16px}
-      .notice .secondary,.notice .purpose{font-size:20px}
-      .address{margin-top:18px;font-size:11px;letter-spacing:.13em}
-      footer{padding:0 28px 28px;font-size:8px;letter-spacing:.08em}footer span:last-child{display:none}footer em{font-size:14px}
-    }
-    @media(min-width:500px) and (max-width:690px){main{padding-top:273px}}
-    @media(max-width:380px){main{padding-top:220px;padding-left:17px;padding-right:17px}h1{font-size:47px}.notice p{font-size:19px}.notice .secondary,.notice .purpose{font-size:19px}}
-    @media(max-height:780px) and (min-width:691px){main{padding-top:42px;padding-bottom:38px}.motto{margin-top:15px}.motif{margin:16px auto 14px}.notice h2{margin-bottom:12px}.notice p{font-size:21px;margin-bottom:11px}.notice .secondary,.notice .purpose{font-size:20px}.address{margin-top:10px}}
-    [lang="ar"] .notice p{line-height:1.8}
-    [lang="ja"] .notice p,[lang="ko"] .notice p,[lang^="zh"] .notice p{font-family:Georgia,"Noto Serif",serif;line-height:1.65}
-    @media(prefers-reduced-motion:reduce){.glyph,.glyph img,.mist,.sky-lines{animation:none!important;transform:none!important;will-change:auto!important}.address{transition:none}}
-  </style>
+  
+  
 </head>
 <body>
-<div class="experience" id="experience">
-  <div class="ether" aria-hidden="true"></div>
-  <div class="sky-lines" aria-hidden="true"></div>
-  <div class="mist" aria-hidden="true"></div>
-  <div class="glyph glyph-owl" aria-hidden="true"><img src="/assets/owl-transparent.png" alt="" width="503" height="537" fetchpriority="high"></div>
-  <div class="glyph glyph-eye" aria-hidden="true"><img src="/assets/eye-transparent.png" alt="" width="513" height="508" fetchpriority="high"></div>
-  <div class="veil" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="masthead"><span class="mast-note" data-i18n="mast">The pursuit of knowledge</span></header>
+<div class="scene">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="stardust" aria-hidden="true"></div>
+  <header dir="ltr">
+    <span class="owl" aria-hidden="true"></span>
+    <div class="language">
+      <button id="choose" type="button" aria-controls="languages" aria-expanded="false" aria-label="Language">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20M4 6.5Q12 10 20 6.5M4 17.5Q12 14 20 17.5"/></svg>
+        <span id="current">EN</span>
+        <svg width="12" height="8" viewBox="0 0 12 8" stroke="currentColor" stroke-width="1.2" fill="none" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+      </button>
+      <div id="languages" hidden></div>
+    </div>
+  </header>
   <main>
-    <h1>ILLUMINATI</h1>
-    <p class="motto">Lux intus, lux mundi</p>
-    <div class="motif" aria-hidden="true"><span></span></div>
-    <section class="notice" aria-labelledby="notice-heading">
-      <h2 id="notice-heading" data-i18n="heading">A Word Before You Write</h2>
-      <p data-i18n="lead">The Order of the Illuminati cannot make you wealthy, famous, or powerful. It does not control the world, direct political affairs, or govern the entertainment industry.</p>
-      <p class="secondary" data-i18n="follow">If these are the promises you seek in joining us, you have come to the wrong place. We ask that you do not contact us for such reasons.</p>
-      <p class="purpose" data-i18n="purpose">Our purpose lies elsewhere: in the pursuit of knowledge, independent thought, and inner discipline.</p>
-    </section>
-    <a class="address" href="mailto:contact@illuminati.cv" dir="ltr">contact@illuminati.cv</a>
+    <div class="emblem" aria-hidden="true">
+      <span class="radiance"></span>
+      <span class="eye"></span>
+    </div>
+    <h1 dir="ltr" lang="la">ILLUMINATI</h1>
+    <p class="motto" lang="la" dir="ltr">Lux intus, lux mundi</p>
+    <p class="intro" data-key="intro">The Order of the Illuminati is devoted to the pursuit of knowledge, independent thought and inner discipline.</p>
+    <button class="write" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 18" width="21" height="16" stroke="currentColor" stroke-width="1.2" fill="none" aria-hidden="true"><rect x="1" y="1" width="22" height="16" rx=".8"/><path d="m1 2 11 8 11-8M1 16l8-8m14 8-8-8"/></svg>
+      <span data-key="button">Correspondence</span>
+    </button>
+    <noscript><p>The Order of the Illuminati cannot make you wealthy, famous, or powerful. It does not control the world, direct political affairs, or govern the entertainment industry. If these are the promises you seek in joining us, you have come to the wrong place. We ask that you do not contact us for such reasons.</p><a href="mailto:contact@illuminati.cv">contact@illuminati.cv</a></noscript>
   </main>
-  <footer><span data-i18n="footer">KNOWLEDGE · DISCERNMENT · INNER LIGHT</span><em dir="ltr">Sapientia in silentio</em><span>MMXXVI</span></footer>
+  <footer dir="ltr" lang="la">Sapientia in silentio</footer>
 </div>
-<script src="/i18n.js"></script>
-<script>
-(function(){
-const root=document.getElementById('experience');
-if(!root||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
-let mx=0,my=0,tx=0,ty=0,frame=0;
-function animate(){mx+=(tx-mx)*.075;my+=(ty-my)*.075;root.style.setProperty('--mx',mx.toFixed(2)+'px');root.style.setProperty('--my',my.toFixed(2)+'px');if(Math.abs(mx-tx)+Math.abs(my-ty)>.12){frame=requestAnimationFrame(animate)}else frame=0}
-root.addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*27;ty=(e.clientY/innerHeight-.5)*18;if(!frame)frame=requestAnimationFrame(animate)},{passive:true});
-root.addEventListener('pointerleave',()=>{tx=0;ty=0;if(!frame)frame=requestAnimationFrame(animate)});
-})();
-</script>
-</body></html>
+<dialog aria-labelledby="heading">
+  <div class="letter">
+    <button class="close" type="button" aria-label="Close" autofocus>
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 3l14 14m-14 0L17 3"/></svg>
+    </button>
+    <span class="owl" aria-hidden="true"></span>
+    <h2 id="heading" data-key="heading">A Word Before You Write</h2>
+    <p data-key="lead">The Order of the Illuminati cannot make you wealthy, famous, or powerful. It does not control the world, direct political affairs, or govern the entertainment industry.</p>
+    <p data-key="follow">If these are the promises you seek in joining us, you have come to the wrong place. We ask that you do not contact us for such reasons.</p>
+    <div class="address" dir="ltr">
+      <a href="mailto:contact@illuminati.cv">contact@illuminati.cv</a>
+      <button class="copy" type="button" aria-label="Copy address">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="6" y="6" width="11" height="12" rx="1"/><path d="M3 14H2V2h11v1.5"/></svg>
+      </button>
+    </div>
+    <span class="feedback" role="status"></span>
+  </div>
+</dialog>
+<script src="languages.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
